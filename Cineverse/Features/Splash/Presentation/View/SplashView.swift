@@ -8,8 +8,17 @@
 import SwiftUI
 
 struct SplashView: View {
+
+    // MARK: - Body
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        content()
+            .ignoresSafeArea()
+    }
+
+    // MARK: - Private Methods
+    private func content() -> some View {
+        Image(.splash)
+            .resizable()
     }
 }
 
