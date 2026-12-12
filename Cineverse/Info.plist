@@ -19,7 +19,7 @@
 	<key>UILaunchScreen</key>
 	<dict>
 		<key>UIImageName</key>
-		<string>splash</string>
+		<string>splash1</string>
 	</dict>
 </dict>
 </plist>

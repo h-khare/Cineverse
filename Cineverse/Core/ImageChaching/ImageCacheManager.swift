@@ -72,11 +72,7 @@ actor ImageCacheManager: ImageCacheProtocol {
     }
 
     /// Stores the decoded image in `NSCache` and writes the original encoded bytes atomically to disk.
-    func insert(
-        _ image: UIImage,
-        data: Data,
-        for url: URL
-    ) async {
+    func insert( _ image: UIImage, data: Data, for url: URL) async {
         insertIntoMemory(image, for: url)
 
         let fileURL = cacheFileURL(for: url)

@@ -7,15 +7,11 @@
 
 import UIKit
 
+//MARK: - ImageCacheProtocol
 protocol ImageCacheProtocol: Sendable {
-
     func image(for url: URL) async -> UIImage?
     func imageData(for url: URL) async -> Data?
-    func insert(
-        _ image: UIImage,
-        data: Data,
-        for url: URL
-    ) async
+    func insert( _ image: UIImage, data: Data, for url: URL) async
     func removeImage(for url: URL) async
     func clearMemory() async
     func clearDisk() async

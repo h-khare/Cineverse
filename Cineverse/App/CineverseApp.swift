@@ -10,7 +10,10 @@ import SwiftUI
 @main
 struct CineverseApp: App {
 
+    // MARK: - Properties
+    /// DI Container for whole app dependenies
     private let container = DIContainer()
+    
     var body: some Scene {
         WindowGroup {
             AppCoordinatorView(container: container)
